@@ -1,0 +1,6 @@
+export { default as Hero } from './Hero.js'
+export { default as About } from './About.js'
+export { default as Team } from './Team.js'
+export { default as Timeline } from './Timeline.js'
+export { default as Awards } from './Awards.js'
+export { default as Cta } from './Cta.js'

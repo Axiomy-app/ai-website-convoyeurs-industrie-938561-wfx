@@ -1,0 +1,5 @@
+export { default as Hero } from './Hero.js'
+export { default as Portfolio } from './Portfolio.js'
+export { default as Casestudies } from './Casestudies.js'
+export { default as Stats } from './Stats.js'
+export { default as Cta } from './Cta.js'
